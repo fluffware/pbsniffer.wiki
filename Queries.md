@@ -5,3 +5,9 @@ Thanks again!
 Best regards
 
 Warrell
+
+
+Thanks, and sorry for the late reply. 
+I've tried it on a few buses and got various packets from them. Do you have a raw capture from the bus I could have a look at? 
+
+simon
